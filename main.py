@@ -191,5 +191,6 @@ Button(
     text="Войти",
     command=connexion
 ).pack(pady=20)
+if __name__ == "__main__":
 
-root.mainloop()
+ root.mainloop()
